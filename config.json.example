@@ -1,0 +1,12 @@
+{
+  "main_bot": {
+    "token": "YOUR_MAIN_BOT_TOKEN",
+    "channel_id": "@your_channel",
+    "channel_url": "https://t.me/your_channel",
+    "support_bot_url": "https://t.me/your_support_bot"
+  },
+  "support_bot": {
+    "token": "YOUR_SUPPORT_BOT_TOKEN",
+    "channel_id": -1001234567890
+  }
+}
