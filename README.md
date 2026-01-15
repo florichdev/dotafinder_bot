@@ -217,7 +217,10 @@ python main.py
 ## 📄 Лицензия
 
 MIT License. 
-См. файл [LICENSE](LICENSE) для подробностей.
+
+## 👤 Автор
+
+Telegram: [@florichdev](https://t.me/florichdev)
 
 ---
 
@@ -228,3 +231,4 @@ MIT License.
 [⭐ Буду благодарен, если поставите звезду](https://github.com/florichdev/dotafinder_bot)
 
 </div>
+
